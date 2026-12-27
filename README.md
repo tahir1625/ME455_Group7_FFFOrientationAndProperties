@@ -15,6 +15,7 @@ This repository contains an interactive Python/Jupyter Notebook simulator that m
 
 ### Repository Contents
 * `last version o polymer fff project.ipynb` – Working interactive Jupyter Notebook model and editable Python source code.
+* `fff_anisotropy_model.py` – Plain Python editable source script of the model and interactive dashboard.
 * `materials_data.csv` – Standalone baseline orthotropic material property dataset (also embedded directly inside the notebook for one-click cloud execution).
 * `README.md` – Project documentation, governing equations, assumptions, dependencies, reproduction guide, and references.
 
